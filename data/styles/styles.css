@@ -114,7 +114,7 @@
 	/*--titleBoxHeight: 100vh;*/
 	--titleBoxHeight: 100px;
 	
-	--lisaguiShadow: none;
+	--lisauiShadow: none;
 }
 
 @media (prefers-color-scheme: light) {
@@ -139,7 +139,7 @@
 		--headerGradient: linear-gradient(to top, rgb(0,0,0,.1), transparent);
 		--footerGradient: linear-gradient(to top, rgb(0,0,0,.1), transparent);
 		
-		--lisaguiShadow: inset 0 0 1vw rgba(0, 0, 0, 0.75);
+		--lisauiShadow: inset 0 0 1vw rgba(0, 0, 0, 0.75);
 	}
 }
 
@@ -888,8 +888,8 @@ script {
 	}
 }
 
-#lisaGUI {
-	box-shadow: var(--lisaguiShadow);
+#lisaUI {
+	box-shadow: var(--lisauiShadow);
 	animation: animatedScreen infinite 30s ease-in-out !important;
 }
 
