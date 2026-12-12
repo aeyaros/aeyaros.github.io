@@ -39,7 +39,6 @@ User-agent: Anthropic
 User-agent: anthropic-ai
 User-agent: AnyPicker
 User-agent: Anyword
-User-agent: Applebot
 User-agent: Applebot-Extended
 User-agent: Aria Browse
 User-agent: Articoolo
@@ -53,6 +52,7 @@ User-agent: BardBot
 User-agent: bedrockbot
 User-agent: BLEXBot
 User-agent: Brave Leo
+User-agent: Brightbot
 User-agent: Brightbot 1.0
 User-agent: ByteDance
 User-agent: Bytespider
@@ -60,6 +60,7 @@ User-agent: CatBoost
 User-agent: CCBot
 User-agent: CC-Crawler
 User-agent: ChatGLM
+User-agent: ChatGLM-Spider
 User-agent: ChatGPT-User
 User-agent: ChatGPT-User/2.0
 User-agent: Chinchilla
@@ -70,6 +71,7 @@ User-agent: Claude-User
 User-agent: claude-web
 User-agent: Claude-Web
 User-agent: ClearScope
+User-agent: CloudVertexBot
 User-agent: Cohere
 User-agent: cohere-ai
 User-agent: cohere-training-data-crawler
@@ -102,13 +104,18 @@ User-agent: DeepAI
 User-agent: DeepL
 User-agent: DeepMind
 User-agent: DeepSeek
+User-agent: DeepSeekBot
 User-agent: Devin
 User-agent: diffbot
 User-agent: Diffbot
 User-agent: Doubao AI
+User-agent: DoubaoBot
 User-agent: DuckAssistBot
 User-agent: Echobot Bot
 User-agent: EchoboxBot
+User-agent: ElevenlabsCrawler
+User-agent: ERNIEBot
+User-agent: ExaBot
 User-agent: Facebookbot
 User-agent: FacebookBot
 User-agent: Factset_spyderbot
@@ -139,11 +146,14 @@ User-agent: GPTBot
 User-agent: Grammarly
 User-agent: Grendizer
 User-agent: Grok
+User-agent: GrokBot
 User-agent: GT Bot
 User-agent: GTBot
 User-agent: Hemingway Editor
 User-agent: Hugging Face
+User-agent: Hunyuan
 User-agent: Hypotenuse AI
+User-agent: iAskBot
 User-agent: iaskspider
 User-agent: iaskspider/2.0
 User-agent: ICC-Crawler
@@ -162,8 +172,12 @@ User-agent: Kafkai
 User-agent: Kangaroo
 User-agent: Kangaroo Bot
 User-agent: Keyword Density AI
+User-agent: KimiBot
 User-agent: Knowledge
 User-agent: KomoBot
+User-agent: laion-huggingface-processor
+User-agent: LAIONDownloader
+User-agent: LinerBot
 User-agent: LLaMA
 User-agent: LLMs
 User-agent: magpie-crawler
@@ -171,6 +185,7 @@ User-agent: MarketMuse
 User-agent: Meltwater
 User-agent: Meta AI
 User-agent: Meta-AI
+User-agent: meta-webindexer
 User-agent: MetaAI
 User-agent: Meta-External
 User-agent: meta-externalagent
@@ -179,12 +194,14 @@ User-agent: meta-externalfetcher
 User-agent: Meta-ExternalFetcher
 User-agent: MetaTagBot
 User-agent: Mistral
+User-agent: MistralAI-Index
+User-agent: MistralAI-Training
 User-agent: MistralAI-User
 User-agent: MistralAI-User/1.0
 User-agent: MJ12bot
+User-agent: MoonshotBot
 User-agent: MyCentralAIScraperBot
 User-agent: Narrative
-User-agent: NeevaBot
 User-agent: netEstate Imprint Crawler
 User-agent: NeuralSEO
 User-agent: Neural Text
@@ -213,8 +230,6 @@ User-agent: peer39_crawler
 User-agent: Perplexity
 User-agent: PerplexityBot
 User-agent: Perplexity-User
-User-agent: Petalbot
-User-agent: PetalBot
 User-agent: Phindbot
 User-agent: PhindBot
 User-agent: PiplBot
@@ -226,6 +241,7 @@ User-agent: python-requests
 User-agent: QualifiedBot
 User-agent: QuillBot
 User-agent: quillbot.com
+User-agent: QwenBot
 User-agent: RobotSpider
 User-agent: Robozilla
 User-agent: Rytr
@@ -259,7 +275,6 @@ User-agent: Sudowrite
 User-agent: SummalyBot
 User-agent: Super Agent
 User-agent: Surfer AI
-User-agent: Teoma
 User-agent: Text Blaze
 User-agent: TextCortex
 User-agent: The Knowledge AI
@@ -268,6 +283,7 @@ User-agent: ThinkChaos
 User-agent: TikTokSpider
 User-agent: Timpibot
 User-agent: TimpiBot
+User-agent: TongyiBot
 User-agent: TurnitinBot
 User-agent: VelenPublicWebCrawler
 User-agent: Vidnami AI
@@ -286,8 +302,11 @@ User-agent: WriterZen
 User-agent: Writescope
 User-agent: Writesonic
 User-agent: xAI
+User-agent: xAI-Grok
 User-agent: YandexAdditional
 User-agent: YandexAdditionalBot
+User-agent: YiBot
+User-agent: YiyanBot
 User-agent: Youbot
 User-agent: YouBot
 User-agent: Zerochat
@@ -295,11 +314,9 @@ User-agent: Zero GTP
 User-agent: Zhipu
 User-agent: Zimm
 Disallow: /
-Disallow: *
 DisallowAITraining: /
-
-Content-Usage: ai=n
+Content-Usage: train-ai=n
 
 User-agent: *
-Disallow: /data/
-Allow: /data/images/social/
+Disallow: /data/downloads
+Content-Usage: train-ai=n
