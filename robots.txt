@@ -314,9 +314,10 @@ User-agent: Zero GTP
 User-agent: Zhipu
 User-agent: Zimm
 Disallow: /
-DisallowAITraining: /
 Content-Usage: train-ai=n
 
 User-agent: *
 Disallow: /data/downloads
 Content-Usage: train-ai=n
+
+Sitemap: https://yaros.ae/sitemap.xml
